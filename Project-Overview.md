@@ -1,5 +1,10 @@
 # Overview
 ## Project Overview - Household Temperature Control System
+This project is to emulate a thremostat using Raspberry Pi 4B along with a joystick, a temperature sensor, and a LCD for user interaction. The three components will be added as devices to the image. The user will use the joystick to send GPIO signals to the kernel for setting desired room temperature. The program will decide to turn on the AC or the heater based on the temperature set and the value read from the SPI temperature sensor. Information will be displayed on the LCD through I2C communication.
+
+### Goals
+* Create three device drivers that use GPIO, I2C, and SPI respectively to communicate with kernel.
+* Create user space application for controlling the devices using ioctl.
 
 ## Hardware Components
 * I2C LCD Module - LCD1602
@@ -7,7 +12,8 @@
 * Joystick Module - HW-504
 
 ## High-Level Block Diagram
-![alt](url)
+![](https://drive.google.com/file/d/1NzRDpcOezqzkKjNR72IBfgNW0VPbyQnM/view?usp=sharing)
+
 # Target Build System
 This project uses buildroot as the build system.
 

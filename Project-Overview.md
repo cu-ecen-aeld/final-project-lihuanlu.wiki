@@ -12,7 +12,7 @@ This project is to emulate a thremostat using Raspberry Pi 4B along with a joyst
 * Joystick Module - HW-504
 
 ## High-Level Block Diagram
-![](https://drive.google.com/file/d/1NzRDpcOezqzkKjNR72IBfgNW0VPbyQnM/view?usp=sharing)
+![](https://github.com/lihuanlu/wiki_image/blob/main/blockdiagram.jpg)
 
 # Target Build System
 This project uses buildroot as the build system.
@@ -40,4 +40,4 @@ aesdchar for the three devices
 [Device Code Repository](https://github.com/lihuanlu/final-project-devices-lihuanlu)  
 
 # Schedule Page
-Schedule Page
+[Schedule Page](https://github.com/users/lihuanlu/projects/2)

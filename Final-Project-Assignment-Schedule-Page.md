@@ -16,4 +16,4 @@
 | Sprint 2 | ✔️ | Li-Huan Lu | [Create main application](https://github.com/lihuanlu/final-project-assignment-lihuanlu/issues/4) |
 | Sprint 3 | ✔️ | Li-Huan Lu | [Add LCD package to image](https://github.com/lihuanlu/final-project-assignment-lihuanlu/issues/5) |
 | Sprint 3 | ✔️ | Li-Huan Lu | [Complete all funtionalities of the main program](https://github.com/lihuanlu/final-project-assignment-lihuanlu/issues/6) |
-| Sprint 3 | ➕ | Li-Huan Lu | [Debug sensor read value and fix button debounce](https://github.com/lihuanlu/final-project-assignment-lihuanlu/issues/7) |
+| Sprint 3 | ✔️ | Li-Huan Lu | [Debug sensor read value and fix button debounce](https://github.com/lihuanlu/final-project-assignment-lihuanlu/issues/7) |
